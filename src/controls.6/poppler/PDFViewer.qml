@@ -98,6 +98,25 @@ Maui.Page
     Maui.InputDialog
     {
         id: _passwordDialog
+        textEntry.Maui.Controls.title: i18n("Password")
+        Component.onCompleted: standardButton(Dialog.Ok).text = i18n("Unlock")
+        textEntry.inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhHiddenText | Qt.ImhSensitiveData
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: _passwordDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + _passwordDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: _passwordDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
 
         title: i18n("Document Locked")
         message: i18n("Please enter your password to unlock and open the file.")
@@ -108,6 +127,24 @@ Maui.Page
     Maui.InputDialog
     {
         id: _annotationDialog
+        textEntry.Maui.Controls.title: i18n("Text")
+        Component.onCompleted: standardButton(Dialog.Ok).text = i18n("Save")
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: _annotationDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + _annotationDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: _annotationDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
 
         property bool editing: false
         property int annotationPage: -1
