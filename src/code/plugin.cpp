@@ -5,6 +5,7 @@
 #include <QQmlEngine>
 #include <QResource>
 #include <QFontDatabase>
+#include <QLoggingCategory>
 
 #include "plugin.h"
 
@@ -28,11 +29,13 @@
 #include <cbz/code/acbf/AcbfStyle.h>
 #include <cbz/code/acbf/AcbfIdentifiedObjectModel.h>
 
+Q_LOGGING_CATEGORY(lcMauiDocumentsPlugin, "mauikit.documents.plugin", QtWarningMsg)
+
 void DocumentsPlugin::registerTypes(const char *uri)
 {
     Q_ASSERT(QLatin1String(uri) == QLatin1String("org.mauikit.documents"));
 
-    qDebug() << "INITIALIZE MAUIKIT DOCUMENTS PLUGIN";
+    qCDebug(lcMauiDocumentsPlugin) << "INITIALIZE MAUIKIT DOCUMENTS PLUGIN";
 #if defined(Q_OS_ANDROID)
     QResource::registerResource(QStringLiteral("assets:/android_rcc_bundle.rcc"));
     QResource::registerResource(QStringLiteral("fonts.qrc"), "fonts");
@@ -74,7 +77,7 @@ void DocumentsPlugin::initializeEngine(QQmlEngine *engine, const char *uri)
 {
     Q_UNUSED(uri);
 
-    qDebug() << "Initialize the MauiKit Documents image provider";
+    qCDebug(lcMauiDocumentsPlugin) << "Initialize the MauiKit Documents image provider";
     /** IMAGE PROVIDERS **/
     engine->addImageProvider("preview", new PreviewImageProvider());
     engine->addImageProvider("pdfpreview", new Thumbnailer());
