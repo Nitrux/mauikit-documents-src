@@ -18,6 +18,10 @@
  */
 
 #include <QQuickImageProvider>
+#include <QDebug>
+#include <QVariant>
+#include <atomic>
+#include <mutex>
 #include <QMutexLocker>
 #include <QStringList>
 #include <limits>
@@ -27,6 +31,18 @@
 QMutex &popplerRenderMutex()
 {
     static QMutex mutex;
+    static std::once_flag diagnosticsInitialized;
+    std::call_once(diagnosticsInitialized, [] {
+        Poppler::setDebugErrorFunction([](const QString &message, const QVariant &) {
+            // Malformed PDF font metadata can produce this warning for every rendered tile.
+            static std::atomic_flag fontWeightWarningLogged = ATOMIC_FLAG_INIT;
+            if (message == QLatin1String("Error: Invalid Font Weight")
+                && fontWeightWarningLogged.test_and_set())
+                return;
+
+            qDebug() << message;
+        }, QVariant());
+    });
     return mutex;
 }
 

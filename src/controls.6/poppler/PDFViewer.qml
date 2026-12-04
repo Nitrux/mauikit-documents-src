@@ -98,7 +98,28 @@ Maui.Page
     Maui.InputDialog
     {
         id: _passwordDialog
-        textEntry.Maui.Controls.title: i18n("Password")
+        Binding
+        {
+            target: _passwordDialog.textEntry.Maui.Controls
+            property: "subtitle"
+            value: i18n("Password required to open the document.")
+        }
+        textEntry.icon.source: template.iconSource
+        Binding
+        {
+            target: _passwordDialog.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
+        template.iconSource: "dialog-password"
+        template.iconSizeHint: 32
+        template.iconVisible: true
+        Binding
+        {
+            target: _passwordDialog.textEntry.Maui.Controls
+            property: "title"
+            value: i18n("Password")
+        }
         Component.onCompleted: standardButton(Dialog.Ok).text = i18n("Unlock")
         textEntry.inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhHiddenText | Qt.ImhSensitiveData
         padding: 0
@@ -127,7 +148,28 @@ Maui.Page
     Maui.InputDialog
     {
         id: _annotationDialog
-        textEntry.Maui.Controls.title: i18n("Text")
+        Binding
+        {
+            target: _annotationDialog.textEntry.Maui.Controls
+            property: "subtitle"
+            value: i18n("Text to save with this annotation.")
+        }
+        textEntry.icon.source: template.iconSource
+        Binding
+        {
+            target: _annotationDialog.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
+        template.iconSource: "document-edit"
+        template.iconSizeHint: 32
+        template.iconVisible: true
+        Binding
+        {
+            target: _annotationDialog.textEntry.Maui.Controls
+            property: "title"
+            value: i18n("Text")
+        }
         Component.onCompleted: standardButton(Dialog.Ok).text = i18n("Save")
         padding: 0
         spacing: Maui.Style.space.small
@@ -206,7 +248,7 @@ Maui.Page
     footBar.rightContent: ToolButton
     {
         visible: control.showSearchControls
-        icon.name: "search"
+        icon.name: "edit-find"
         checkable: true
         checked: control.searchVisible
         Maui.Controls.toolTipText: checked ? i18n("Hide search bar") : i18n("Search in document")
