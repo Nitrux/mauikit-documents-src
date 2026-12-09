@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: mauikit-documents\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/mauikit-documents-src/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2025-04-23 11:40+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
@@ -12,94 +12,190 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 24.12.3\n"
+"X-Generator: TolkTolk\n"
 
-#: src/code/cbz/code/ArchiveBookModel.cpp:568
-#, kde-format
-msgid "Creating archive in %1"
-msgstr "Création en cours d'une archive dans %1..."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["957210a912c4eade887f7acde905f1314ef1956aa42b1d2b21ee58a6cd743e8f",
+# "contextual:9501c7ac41c944cd8111315e2f254ee7d3f97704065661eed219be89e4afb160"]]
+#: src/controls.6/poppler/PDFViewer.qml:196
+msgid "Add Annotation"
+msgstr "Ajouter une annotation"
 
-#: src/code/cbz/code/ArchiveBookModel.cpp:580
-#, kde-format
-msgid "Writing in ACBF data"
-msgstr "Écriture en cours de données « ACBF »..."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["88595eb5c91420efddf8758741676c76f16a941881feaff90ba95605fff65137",
+# "contextual:09a4352be2ef6281ed7e51a8f80c7b69a0bbf5fa306b0d50f85792a91420030f"]]
+#: src/controls.6/poppler/PDFViewer.qml:715
+msgid "Add Note"
+msgstr "Ajouter une note"
 
-#: src/code/cbz/code/ArchiveBookModel.cpp:591
-#, kde-format
+#: src/controls.6/poppler/PDFViewer.qml:235
+msgid "Case sensitive"
+msgstr "Sensible à la casse"
+
+#: src/controls.6/poppler/PDFViewer.qml:730
+msgid "Copy"
+msgstr "Copier"
+
+#: src/code/cbz/code/ArchiveBookModel.cpp:595
 msgid "Copying across all files not marked for deletion"
 msgstr "Copie en cours de tous les fichiers, non marqués pour suppression..."
 
-#: src/code/cbz/code/ArchiveBookModel.cpp:599
-#, kde-format
-msgid "Copying over %1"
-msgstr "Copie en cours vers %1..."
-
-#: src/code/cbz/code/ArchiveBookModel.cpp:628
-#, kde-format
+#: src/code/cbz/code/ArchiveBookModel.cpp:632
 msgid "Copying all content from %1 to %2"
 msgstr "Copie en cours de la totalité du contenu de %1 vers %2..."
 
-#: src/code/cbz/code/ArchiveBookModel.cpp:638
-#, kde-format
-msgid ""
-"Successfully replaced old archive with the new archive - now loading the new "
-"archive..."
-msgstr ""
-"Ancienne archive remplacée avec succès par la nouvelle archive. Maintenant, "
-"chargement en cours de la nouvelle archive..."
+#: src/code/cbz/code/ArchiveBookModel.cpp:603
+msgid "Copying over %1"
+msgstr "Copie en cours vers %1..."
 
-#: src/controls.6/poppler/PDFViewer.qml:48
-#, kde-format
+#: src/code/cbz/code/ArchiveBookModel.cpp:572
+msgid "Creating archive in %1"
+msgstr "Création en cours d'une archive dans %1..."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["57d9c8101d717350fe754e35342c363857a6399287616b8c359e76e7c7d0549a",
+# "contextual:f80bab4558209ea29ccc11127e2e1d454b511350ed6fdad8ee5c37b466bb3cca"]]
+#: src/controls.6/poppler/PDFViewer.qml:979
+msgid "Delete Annotation"
+msgstr "Supprimer une annotation"
+
+#: src/controls.6/poppler/PDFViewer.qml:142
 msgid "Document Locked"
 msgstr "Document verrouillé"
 
-#: src/controls.6/poppler/PDFViewer.qml:49
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["339df672706ffd6604797b0ffead41e054f2514e3b7bcaac6612ac0acc280ba7",
+# "contextual:a124fa32eec0e34af17fa02c336ebeaf2ded0053fb0db8044b2b0c40fa7ea344"]]
+#: src/controls.6/poppler/PDFViewer.qml:196
+#: src/controls.6/poppler/PDFViewer.qml:966
+msgid "Edit Annotation"
+msgstr "Modifier une annotation"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["237c34a6f9d094fc356b3b95ff77827175705440ea20bee67f9f142eeb257ca6",
+# "contextual:9663f6b5655631033a9d4285e4a9d317e639c4345c9344f75936dff7daea89e7"]]
+#: src/controls.6/poppler/PDFViewer.qml:197
+msgid "Enter the annotation text."
+msgstr "Saisissez le texte de l'annotation"
+
+#: src/controls.6/poppler/PDFViewer.qml:1103
+msgid "Error"
+msgstr "Erreur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["27eae261cbd8c3aab034bfea7eef72c4890bab7f2aa0eec648fb9cc528e988ac",
+# "contextual:b2662c7dc44c520e0e01fab9f49f1c8073d42281d2a333dd52064b7854262328"]]
+#: src/controls.6/poppler/PDFViewer.qml:254
+msgid "Hide search bar"
+msgstr "Cacher la barre de recherche"
+
+#: src/controls.6/poppler/PDFViewer.qml:1103
+msgid "Locked"
+msgstr "Verrouillé"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ff9c8b8c0677c3d05a018508b29783af6de561164b9f8ecd64a6cdbdcf3e48f5",
+# "contextual:92b8c052737090643cf5d5e469294da8fd9b5ff9879bf4d4ac41090fc6e4cef0"]]
+#: src/controls.6/poppler/PDFViewer.qml:121
+msgid "Password"
+msgstr "Mot de passe"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cea66316be96b034202f407fd84781823a74fd133581b024f3bfabd2b94be5f5",
+# "contextual:63dd09849444e0eb43530584386d7fb8e2cb0998c608952adb47818dcc3013e0"]]
+#: src/controls.6/poppler/PDFViewer.qml:105
+msgid "Password required to open the document."
+msgstr "Un mot de passe est requis pour ouvrir le document"
+
+#: src/controls.6/poppler/PDFViewer.qml:143
 msgid "Please enter your password to unlock and open the file."
 msgstr ""
 "Veuillez saisir votre mot de passe pour déverrouiller et ouvrir le fichier."
 
-#: src/controls.6/poppler/PDFViewer.qml:72
-#, kde-format
-msgid "Case sensitive"
-msgstr "Sensible à la casse"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["71dc74873e23107dfda512ec806b4cf4b98270b4937e2bcc4202b8a79359d6b5",
+# "contextual:8bf414977ed2926fcfc23d8e92b482e7f1eaf46fa45bf8b0d09f2872260b0c65"]]
+#: src/controls.6/poppler/PDFViewer.qml:173
+msgid "Save"
+msgstr "Enregistrer"
 
-#: src/controls.6/poppler/PDFViewer.qml:221
-#, kde-format
-msgid "Copy"
-msgstr "Copier"
-
-#: src/controls.6/poppler/PDFViewer.qml:233
-#, kde-format
-msgid "Search"
-msgstr "Rechercher"
-
-#: src/controls.6/poppler/PDFViewer.qml:238
-#, kde-format
+#: src/controls.6/poppler/PDFViewer.qml:737
 msgid "Search Selected Text on Google..."
 msgstr "Rechercher le texte sélectionné sur le site Google..."
 
-#: src/controls.6/poppler/PDFViewer.qml:451
-#, kde-format
-msgid "Locked"
-msgstr "Verrouillé"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e1b556a512b061a70aef966167d545793fbab115adedbbe7c2b024f7c3102392",
+# "contextual:b2662c7dc44c520e0e01fab9f49f1c8073d42281d2a333dd52064b7854262328"]]
+#: src/controls.6/poppler/PDFViewer.qml:254
+msgid "Search in document"
+msgstr "Rechercher dans le document"
 
-#: src/controls.6/poppler/PDFViewer.qml:451
-#, kde-format
-msgid "Error"
-msgstr "Erreur"
+#: src/code/cbz/code/ArchiveBookModel.cpp:642
+msgid ""
+"Successfully replaced old archive with the new archive - now loading the new"
+" archive..."
+msgstr ""
+"Ancienne archive remplacée avec succès par la nouvelle archive. Maintenant, "
+"chargement en cours de la nouvelle archive..."
 
-#: src/controls.6/poppler/PDFViewer.qml:452
-#, kde-format
-msgid "This document is password protected."
-msgstr "Ce document est protégé par un mot de passe."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bbb0bd5ff551e76b0b589a3b876216b1703b1e437b56d06a9e03e52ee5250d1a",
+# "contextual:0c81fb51474cfe82f5b798c250120cf15af55274a53e66f3f99f97404d7c34b2"]]
+#: src/controls.6/poppler/PDFViewer.qml:171
+msgid "Text"
+msgstr "Texte"
 
-#: src/controls.6/poppler/PDFViewer.qml:452
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f96e3ff5f8c882a9d61aa317efa2139d850cf5194e93dc17a9f424961d88d451",
+# "contextual:5c08382f359ecce48407cc3413a703bff5e7c563defbcb51b22fde087ee8b06c"]]
+#: src/controls.6/poppler/PDFViewer.qml:155
+msgid "Text to save with this annotation."
+msgstr "Texte à sauver avec cette annotation"
+
+#: src/controls.6/poppler/PDFViewer.qml:1104
 msgid "There has been an error loading this document."
 msgstr "Une erreur est survenue durant le chargement de ce document."
 
-#: src/controls.6/poppler/PDFViewer.qml:457
-#, kde-format
+#: src/controls.6/poppler/PDFViewer.qml:1104
+msgid "This document is password protected."
+msgstr "Ce document est protégé par un mot de passe."
+
+#: src/controls.6/poppler/PDFViewer.qml:1109
 msgid "UnLock"
 msgstr "Déverrouiller"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3e1eafe5296a5f8254c7cd5c32466df2d7a2c758d9e517b541f1823f15b37338",
+# "contextual:c439b418bfa8226bd792762a255ab7d6c93a81e51c2bb00702703ee29eee1d67"]]
+#: src/controls.6/poppler/PDFViewer.qml:123
+msgid "Unlock"
+msgstr "Déverrouiller"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bc1df4095f1feb0539992638ca5b9f62b29ec2310dc93e086852057614ea2bb9",
+# "contextual:9663f6b5655631033a9d4285e4a9d317e639c4345c9344f75936dff7daea89e7"]]
+#: src/controls.6/poppler/PDFViewer.qml:197
+msgid "Update the annotation text."
+msgstr "Actualiser le texte de l'annotation"
+
+#: src/code/cbz/code/ArchiveBookModel.cpp:584
+msgid "Writing in ACBF data"
+msgstr "Écriture en cours de données « ACBF »..."
+
+#, kde-format
+#~ msgid "Search"
+#~ msgstr "Rechercher"

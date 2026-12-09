@@ -1,7 +1,8 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/mauikit-documents-src/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2024-04-23 19:32\n"
 "Last-Translator: \n"
@@ -11,95 +12,248 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Crowdin-Project: kdeorg\n"
-"X-Crowdin-Project-ID: 269464\n"
-"X-Crowdin-Language: zh-CN\n"
 "X-Crowdin-File: /kf6-trunk/messages/mauikit-documents/mauikitdocuments.pot\n"
 "X-Crowdin-File-ID: 56988\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-Project: kdeorg\n"
+"X-Crowdin-Project-ID: 269464\n"
+"X-Generator: TolkTolk\n"
 
-#: src/code/cbz/code/ArchiveBookModel.cpp:568
-#, kde-format
-msgid "Creating archive in %1"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c9d0d277988cd6d554673611c4a92a33b904fdb22563f06c467bd1b28d6115ad",
+# "contextual:a28a2e3cfd0e5e471b2ddecb7c03ae69d0df7f34657e415d93c9f320b45108be"]]
+#: src/controls.6/poppler/PDFViewer.qml:196
+msgid "Add Annotation"
+msgstr "添加注释"
 
-#: src/code/cbz/code/ArchiveBookModel.cpp:580
-#, kde-format
-msgid "Writing in ACBF data"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e9882ca465d65f1837401ff873bb28bbdc1014f4197807be5661851938a7e105",
+# "contextual:31b7071ed431fbbe4b0b2d9489c75facb0aab367eb39f62d316936b59e4da36d"]]
+#: src/controls.6/poppler/PDFViewer.qml:715
+msgid "Add Note"
+msgstr "添加便签"
 
-#: src/code/cbz/code/ArchiveBookModel.cpp:591
-#, kde-format
-msgid "Copying across all files not marked for deletion"
-msgstr ""
-
-#: src/code/cbz/code/ArchiveBookModel.cpp:599
-#, kde-format
-msgid "Copying over %1"
-msgstr ""
-
-#: src/code/cbz/code/ArchiveBookModel.cpp:628
-#, kde-format
-msgid "Copying all content from %1 to %2"
-msgstr ""
-
-#: src/code/cbz/code/ArchiveBookModel.cpp:638
-#, kde-format
-msgid ""
-"Successfully replaced old archive with the new archive - now loading the new "
-"archive..."
-msgstr ""
-
-#: src/controls.6/poppler/PDFViewer.qml:48
-#, kde-format
-msgid "Document Locked"
-msgstr ""
-
-#: src/controls.6/poppler/PDFViewer.qml:49
-#, kde-format
-msgid "Please enter your password to unlock and open the file."
-msgstr ""
-
-#: src/controls.6/poppler/PDFViewer.qml:72
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8c7e3447ec67023e1d9a934eafb046b343c78d4797cdfd705f65e6ff371a4295",
+# "contextual:2e2842ba7bdc2ccff603682f2285e612fc11129c27ad82d7ec8188bd12dcd2a8"]]
+#: src/controls.6/poppler/PDFViewer.qml:235
 msgid "Case sensitive"
-msgstr ""
+msgstr "区分大小写"
 
-#: src/controls.6/poppler/PDFViewer.qml:221
-#, kde-format
+#: src/controls.6/poppler/PDFViewer.qml:730
 msgid "Copy"
 msgstr "复制"
 
-#: src/controls.6/poppler/PDFViewer.qml:233
-#, kde-format
-msgid "Search"
-msgstr "搜索"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e8d2bd2b65228774539f55ee5873a2e8189ae5ff3510c8ce64012a6030e37625",
+# "contextual:d74aea50fae36bfa8d8579c7aee985bac05a3a28447335ba17e69a6d17e18fd7"]]
+#: src/code/cbz/code/ArchiveBookModel.cpp:595
+msgid "Copying across all files not marked for deletion"
+msgstr "复制所有未标记为删除的文件"
 
-#: src/controls.6/poppler/PDFViewer.qml:238
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e6bfbb9f881bca27a50b68385046f4d2029847fc0bb1ac3265da00e34d0f36dd",
+# "contextual:3707c46cada707e3e89a2f39c74841871e0cda57b1b608a56c6f85146c5d55b4"]]
+#: src/code/cbz/code/ArchiveBookModel.cpp:632
+msgid "Copying all content from %1 to %2"
+msgstr "将所有内容从%1复制到%2"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e14d0c0665d8774ccb3ecbbec3eb675ef685dabb735231ae2c10d0a91a508e26",
+# "contextual:f958157d3ac444f044177492df99762048591446c7127249ed11a64447042e87"]]
+#: src/code/cbz/code/ArchiveBookModel.cpp:603
+msgid "Copying over %1"
+msgstr "覆盖%1文件"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["19bdef967c61fcb89f60c2de3647c0b8b6a769b3869dd0b9499be378e4c1dfdf",
+# "contextual:2fb136a0c48946a6e0d92a1a1f6836811f10f8496b22fe751a04af730ac25e99"]]
+#: src/code/cbz/code/ArchiveBookModel.cpp:572
+msgid "Creating archive in %1"
+msgstr "在%1创建归档文件"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ab1cc6565f955e79d658bcd873b9951dd22994f84e366b6d0cb55745cf97e574",
+# "contextual:21d2d1f1c1911a60939057b77518e371d9e23db81aaf6ae49231bc51fa4a0ab9"]]
+#: src/controls.6/poppler/PDFViewer.qml:979
+msgid "Delete Annotation"
+msgstr "删除注释"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["11fb3e628205615dfcce64bbe854305c72c277b465b31ce9ce75b8be1ebc7134",
+# "contextual:98abc44aceeeb8a4874b932e78b74a14dce5b8759abac0a7c09f72f3e157b910"]]
+#: src/controls.6/poppler/PDFViewer.qml:142
+msgid "Document Locked"
+msgstr "文档已锁定"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["408e01b593d5e41d3f516489b128fda3f86ad75e8ed03e3f113415dca6eeac11",
+# "contextual:41bd6e8cb972bbfd36297f51d202c2271614564e356bb3cb29162407d5acd9c8"]]
+#: src/controls.6/poppler/PDFViewer.qml:196
+#: src/controls.6/poppler/PDFViewer.qml:966
+msgid "Edit Annotation"
+msgstr "编辑注释"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["37cdd1931b018175ccc15a016e19c9a58865085c51b4bbe629049f64480dba92",
+# "contextual:d659717b6af28d8d5fb8f3034908b3b29f732995cf014309c82aa7f2c437ce46"]]
+#: src/controls.6/poppler/PDFViewer.qml:197
+msgid "Enter the annotation text."
+msgstr "输入注释文本"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0bc1fb72ae1be5c5f95031df7a72d2dd795c5405548e9098e81f90c64190f52d",
+# "contextual:6302c76545f7c7db2bf042a6b3788edd2b0dbe8b23c7c767ee03a59ae44e5d08"]]
+#: src/controls.6/poppler/PDFViewer.qml:1103
+msgid "Error"
+msgstr "错误"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["320115177f900a72a7b6cc6f0bd21a17e0360cae3ddb0f6b45bdb067bebb4472",
+# "contextual:dc148d88d3fe7458dacfe8014b37aba0c98721a14f7de22ccfa31c2e2edf049f"]]
+#: src/controls.6/poppler/PDFViewer.qml:254
+msgid "Hide search bar"
+msgstr "隐藏搜索栏"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["56cee9095850d2fad2cf11fe8b0b3e4a3d000e5d7e215d3d9e3541dc6815d303",
+# "contextual:0222b60ba0febf56da83da8abb143a6b795bdeaf3a77f544378054547abc7640"]]
+#: src/controls.6/poppler/PDFViewer.qml:1103
+msgid "Locked"
+msgstr "已锁定"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a621ab606db2a11f63edc576a729843b8269250dc324206871d90635ac5e531c",
+# "contextual:dc583ab1d8887a6f96701910705eea3f3747c2970c1c851fb0f59ff67bf533a5"]]
+#: src/controls.6/poppler/PDFViewer.qml:121
+msgid "Password"
+msgstr "密码"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7e3e266a7461939d42c5e73a952aa84d89f3b864a09ddf88dcc0a0a905966b1a",
+# "contextual:e1a8a74f99f13f5ffc15d48130e14e3de3c9d2c15a7e7f49c8abe9cec50cd097"]]
+#: src/controls.6/poppler/PDFViewer.qml:105
+msgid "Password required to open the document."
+msgstr "需要密码才能打开文档。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fc5592bea5a0a402e49f7f6a478e708c1413b1a4c8d53cf3f9bb154254cb3d36",
+# "contextual:6e7d3fae377621d4f50b5590f5422e1e6478aaf702c29f7b35772c311325fc52"]]
+#: src/controls.6/poppler/PDFViewer.qml:143
+msgid "Please enter your password to unlock and open the file."
+msgstr "请输入密码以解锁并打开文件。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a3030bf8f16dc63c6b277564c68f78a3be5abe5f2907c51826dee7184ff793fd",
+# "contextual:842140ae35a290172a222fc63ec846705eac7803f7fd4f7cdb376fe47691302c"]]
+#: src/controls.6/poppler/PDFViewer.qml:173
+msgid "Save"
+msgstr "保存"
+
+#: src/controls.6/poppler/PDFViewer.qml:737
 msgid "Search Selected Text on Google..."
 msgstr "在 Google 上搜索选定的文本..."
 
-#: src/controls.6/poppler/PDFViewer.qml:451
-#, kde-format
-msgid "Locked"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bafd0e26bdd0869adcbea7cf37e3229fb8f5c2253302af1cbb21d3b744e0fb43",
+# "contextual:dc148d88d3fe7458dacfe8014b37aba0c98721a14f7de22ccfa31c2e2edf049f"]]
+#: src/controls.6/poppler/PDFViewer.qml:254
+msgid "Search in document"
+msgstr "在文档中搜索"
 
-#: src/controls.6/poppler/PDFViewer.qml:451
-#, kde-format
-msgid "Error"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5c488789cf29c8a225d56ea5ce0b0393f710f8fe7c356a434b8d4ab13e7e5b53",
+# "contextual:c0c15d826954a62102c1a0d242c599507d7962cb248b4cba0ce91a48c7d18067"]]
+#: src/code/cbz/code/ArchiveBookModel.cpp:642
+msgid ""
+"Successfully replaced old archive with the new archive - now loading the new"
+" archive..."
+msgstr "成功用新归档文件替换了旧文件——现在正在加载新归档文件…"
 
-#: src/controls.6/poppler/PDFViewer.qml:452
-#, kde-format
-msgid "This document is password protected."
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dd81861811e57bf7d235568e929fd62cac6a2aefa0743e141ae8af8862dea346",
+# "contextual:6b4175658d1b1f8528674bba94ceb00d07579a1c7df166f41fe09050dca69ad7"]]
+#: src/controls.6/poppler/PDFViewer.qml:171
+msgid "Text"
+msgstr "文本"
 
-#: src/controls.6/poppler/PDFViewer.qml:452
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f738fd8ab518bcd31793005b6171b472b978de9eb76841bec043beade5537a84",
+# "contextual:5de2ab0167584f4356415fd0f700b025eb2ce428ef7b48d9a8db192fa03bacfd"]]
+#: src/controls.6/poppler/PDFViewer.qml:155
+msgid "Text to save with this annotation."
+msgstr "用于保存此注释的文本。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["572d0d2e178a05f797e5356f965ff3f732432ef900344bf27e322a0f67a7e074",
+# "contextual:b2b2db9c6b27dd3a79489d22270f975f3ee71a5bf8a519b2a48b94727f71a849"]]
+#: src/controls.6/poppler/PDFViewer.qml:1104
 msgid "There has been an error loading this document."
-msgstr ""
+msgstr "在加载此文档时出现了错误。"
 
-#: src/controls.6/poppler/PDFViewer.qml:457
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d0f4c89063abb77ca3e213047952fd65214216a26bbf62a8c6c2ba57126f5dbc",
+# "contextual:b2b2db9c6b27dd3a79489d22270f975f3ee71a5bf8a519b2a48b94727f71a849"]]
+#: src/controls.6/poppler/PDFViewer.qml:1104
+msgid "This document is password protected."
+msgstr "此文档受到密码保护。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["70fba17fffb72f1a38e31df23c2fd5efcf62b8c57e259b9572b97ae4048beb6e",
+# "contextual:b9e347cce6f2506d94a4cdea1b348aba5684c36fb585840e923f4571444ea34b"]]
+#: src/controls.6/poppler/PDFViewer.qml:1109
 msgid "UnLock"
-msgstr ""
+msgstr "解锁"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["70fba17fffb72f1a38e31df23c2fd5efcf62b8c57e259b9572b97ae4048beb6e",
+# "contextual:e9baf7bf36f2a21d435e2462f08ce65b93d2bbead2f21e06cd7e2ecedf001791"]]
+#: src/controls.6/poppler/PDFViewer.qml:123
+msgid "Unlock"
+msgstr "解锁"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3d79682707d9e4c979d5ad33e903e102a7ebdc9a5286b7fcfefbe6ff61ea0d11",
+# "contextual:d659717b6af28d8d5fb8f3034908b3b29f732995cf014309c82aa7f2c437ce46"]]
+#: src/controls.6/poppler/PDFViewer.qml:197
+msgid "Update the annotation text."
+msgstr "更新注释文本"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["88087859b15b009958c2549ca27fc074c28981a311e62caa6045e72dc71a0c71",
+# "contextual:5da6e4e322c421cefa1222f5f76aeb6c62b1936bad8475cd2a237e3523789673"]]
+#: src/code/cbz/code/ArchiveBookModel.cpp:584
+msgid "Writing in ACBF data"
+msgstr "写入ACBF数据"
+
+#, kde-format
+#~ msgid "Search"
+#~ msgstr "搜索"

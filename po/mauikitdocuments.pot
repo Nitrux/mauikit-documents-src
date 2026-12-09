@@ -1,0 +1,140 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the mauikit-documents-src package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: mauikit-documents-src\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/mauikit-documents-src/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/controls.6/poppler/PDFViewer.qml:196
+msgid "Add Annotation"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:715
+msgid "Add Note"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:235
+msgid "Case sensitive"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:730
+msgid "Copy"
+msgstr ""
+
+#: src/code/cbz/code/ArchiveBookModel.cpp:595
+msgid "Copying across all files not marked for deletion"
+msgstr ""
+
+#: src/code/cbz/code/ArchiveBookModel.cpp:632
+msgid "Copying all content from %1 to %2"
+msgstr ""
+
+#: src/code/cbz/code/ArchiveBookModel.cpp:603
+msgid "Copying over %1"
+msgstr ""
+
+#: src/code/cbz/code/ArchiveBookModel.cpp:572
+msgid "Creating archive in %1"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:979
+msgid "Delete Annotation"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:142
+msgid "Document Locked"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:196
+#: src/controls.6/poppler/PDFViewer.qml:966
+msgid "Edit Annotation"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:197
+msgid "Enter the annotation text."
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:1103
+msgid "Error"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:254
+msgid "Hide search bar"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:1103
+msgid "Locked"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:121
+msgid "Password"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:105
+msgid "Password required to open the document."
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:143
+msgid "Please enter your password to unlock and open the file."
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:173
+msgid "Save"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:737
+msgid "Search Selected Text on Google..."
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:254
+msgid "Search in document"
+msgstr ""
+
+#: src/code/cbz/code/ArchiveBookModel.cpp:642
+msgid ""
+"Successfully replaced old archive with the new archive - now loading the new"
+" archive..."
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:171
+msgid "Text"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:155
+msgid "Text to save with this annotation."
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:1104
+msgid "There has been an error loading this document."
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:1104
+msgid "This document is password protected."
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:1109
+msgid "UnLock"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:123
+msgid "Unlock"
+msgstr ""
+
+#: src/controls.6/poppler/PDFViewer.qml:197
+msgid "Update the annotation text."
+msgstr ""
+
+#: src/code/cbz/code/ArchiveBookModel.cpp:584
+msgid "Writing in ACBF data"
+msgstr ""
