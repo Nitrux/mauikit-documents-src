@@ -5,26 +5,26 @@
         <message>
             <source>QIODevice::Append is not supported for GZIP</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["54379013bbe5dc3ee99ff8625d24660dc17d11e0ab1d9dc8bb4034c8e6f18590", "contextual:85c90437957a5f0b33c8bf8161b23a9c3762d9760cc1cb195c47e52b618f5cee"]]</translatorcomment>
-            <translation>QIODevice::Append不支持GZIP格式。</translation>
+TolkTolk records: [["158f24262139f4d6074c8c803071093523d44be17bea7f58a6098920746a9354", "contextual:a69539ff93d95e27e7a302a5d7d320dee98cad1c6f8a1dedc863c0be93711da9"]]</translatorcomment>
+            <translation>GZIP格式不支持QIODevice::Append方法</translation>
         </message>
         <message>
             <source>Opening gzip for both reading and writing is not supported</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4440d67ec37c103d98dfdf9015726f27aaabe7bd0a14fbfdb88efe7cfe62df6e", "contextual:85c90437957a5f0b33c8bf8161b23a9c3762d9760cc1cb195c47e52b618f5cee"]]</translatorcomment>
-            <translation>既不能读取也不能写入gzip文件。</translation>
+TolkTolk records: [["7010ae3bfaeb2738db3e04f5c5c5e901020150853a81ea7b02b4e6b4eaccb410", "contextual:a69539ff93d95e27e7a302a5d7d320dee98cad1c6f8a1dedc863c0be93711da9"]]</translatorcomment>
+            <translation>不支持同时以读写模式打开gzip文件</translation>
         </message>
         <message>
             <source>You can open a gzip either for reading or for writing. Which is it?</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["78a3d7a669edd0d2a956eb6da262da28b82d7e2688ac04fa9c97bfa91cde375e", "contextual:85c90437957a5f0b33c8bf8161b23a9c3762d9760cc1cb195c47e52b618f5cee"]]</translatorcomment>
-            <translation>你可以选择读取或写入gzip文件，具体是哪种操作呢？</translation>
+TolkTolk records: [["4ddc141c490822252bbc02a34f97cd4a60a0f7d3b48e68425f815337b859c701", "contextual:a69539ff93d95e27e7a302a5d7d320dee98cad1c6f8a1dedc863c0be93711da9"]]</translatorcomment>
+            <translation>你可以打开一个gzip文件进行读取或写入。到底是哪种操作呢？</translation>
         </message>
         <message>
             <source>Could not gzopen() file</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f29cbf1a8e10ea537b27c63b9f6745fbf41216d195460d37ee2ecb90ca4cbd0a", "contextual:d72f14f2e04b90e8853efe7095e4e1f42865f897df53a0a2b92ef32e60cbdaeb"]]</translatorcomment>
-            <translation>无法打开文件</translation>
+TolkTolk records: [["73dd9129874fe2adc00dab9324ac7e0777636984639fd9bff17469b0aefdb810", "contextual:e762f61a884ec5d9123d386cf96a05576bb3eac6fcd006d5decf536a0bfdcdd3"]]</translatorcomment>
+            <translation>无法'}, gzopen() 文件</translation>
         </message>
     </context>
     <context>
@@ -32,14 +32,14 @@ TolkTolk records: [["f29cbf1a8e10ea537b27c63b9f6745fbf41216d195460d37ee2ecb90ca4
         <message>
             <source>QIODevice::Append is not supported for QuaZIODevice</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5d448225480cf59a8e86646dcf6e76295b9f3e90cc0fbf8255b15beafd93d85d", "contextual:3e6cf0704ae52a9bff556ae9d7b0bea5b20c09886801f99a05f3602c521be5cc"]]</translatorcomment>
-            <translation>QIODevice::Append 不支持 QuaZIODevice</translation>
+TolkTolk records: [["434fe5b3fe2884372d70b7979f936cade4d222fa8c2ce46becb83604ef4ad4e1", "contextual:5004d8a12a151f2e5f9fc8f43ae2bf46230358da9155dff69d4c2799992b3816"]]</translatorcomment>
+            <translation>QIODevice::Append不支持QuaZIODevice</translation>
         </message>
         <message>
             <source>QIODevice::ReadWrite is not supported for QuaZIODevice</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["879be68a9e9a421b3c4e3b8bf8fe7b91a121e1f6946941741402322988de5623", "contextual:3e6cf0704ae52a9bff556ae9d7b0bea5b20c09886801f99a05f3602c521be5cc"]]</translatorcomment>
-            <translation>QIODevice::ReadWrite 不支持 QuaZIODevice</translation>
+TolkTolk records: [["d4de5ce246fefc685e130eb5abc057d571abea8364db148e7b16b681774986e2", "contextual:5004d8a12a151f2e5f9fc8f43ae2bf46230358da9155dff69d4c2799992b3816"]]</translatorcomment>
+            <translation>QIODevice::ReadWrite不支持QuaZIODevice</translation>
         </message>
     </context>
     <context>
@@ -47,7 +47,7 @@ TolkTolk records: [["879be68a9e9a421b3c4e3b8bf8fe7b91a121e1f6946941741402322988d
         <message>
             <source>ZIP/UNZIP API error %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2a5a8124d5e716629007ffe4217c6aee6ea3ee77b34cef21a3fbc2bfcc67394c", "contextual:caa845590dd9998196c76e65e413d46814a77bd7c8be4c36f4af5e5f46eddde9"]]</translatorcomment>
+TolkTolk records: [["2a5a8124d5e716629007ffe4217c6aee6ea3ee77b34cef21a3fbc2bfcc67394c", "contextual:4e28975accf1f5738d2d6852d4ce5a37dd352e98fcef6bdd917af0a6fe2b4305"]]</translatorcomment>
             <translation>ZIP/UNZIP API错误 %1</translation>
         </message>
     </context>
