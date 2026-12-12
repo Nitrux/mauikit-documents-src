@@ -25,6 +25,7 @@
 #include <QVariantMap>
 #include <QQmlEngine>
 #include <memory>
+#include <atomic>
 
 #include <poppler/qt6/poppler-qt6.h>
 
@@ -124,6 +125,7 @@ Q_SIGNALS:
     void modifiedChanged();
     void renderRevisionChanged();
     void capabilitiesChanged();
+    void searchFinished(int page, const QVariantList &results, bool wrapped);
 
 private Q_SLOTS:
     // void _q_populate(PdfPagesList pagesList);
@@ -131,6 +133,8 @@ private Q_SLOTS:
 public Q_SLOTS:
     void unlock(const QString &ownerPassword, const QString &password);
     QVariantList search(int page, const QString& text, Qt::CaseSensitivity caseSensitivity = Qt::CaseSensitive);
+    void searchAsync(int startPage, const QString &text, Qt::CaseSensitivity caseSensitivity = Qt::CaseSensitive);
+    void cancelSearch();
     QString getText(const QRectF &rect,const QSize &pageSize, int page);
     Q_INVOKABLE bool setFormFieldValue(int page, int id, const QVariant &value);
     Q_INVOKABLE bool setAnnotationProperties(int page, int index, const QVariantMap &properties);
@@ -140,6 +144,7 @@ public Q_SLOTS:
     Q_INVOKABLE bool saveChangesAs(const QUrl &outputPath);
     
 private:
+    std::shared_ptr<std::atomic_bool> m_searchCancel;
     QUrl m_path;
     QString m_id; //id of this document for the provider
     int m_providersNumber;

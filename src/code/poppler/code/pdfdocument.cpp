@@ -23,6 +23,8 @@
 #include <poppler/qt6/poppler-form.h>
 
 #include <QDebug>
+#include <QFutureWatcher>
+#include <mutex>
 #include <QFileInfo>
 #include <QMetaType>
 #include <QMutexLocker>
@@ -104,6 +106,7 @@ void PdfDocument::setPath(QUrl &pathName)
         return;
     }
 
+    cancelSearch();
     m_path = pathName;
     Q_EMIT pathChanged();
 
@@ -118,6 +121,7 @@ int PdfDocument::pageCount() const
 
 bool PdfDocument::loadDocument(const QString &pathName, const QString &password, const QString &userPassword)
 {
+    cancelSearch();
     qDebug() << "Loading document...";
 
     if (pathName.isEmpty()) {
@@ -633,6 +637,7 @@ bool PdfDocument::removeAnnotation(int pageNumber, int annotationIndex)
 
 void PdfDocument::markModified()
 {
+    cancelSearch();
     const bool wasModified = m_modified;
     m_modified = true;
     ++m_renderRevision;
@@ -723,10 +728,9 @@ bool PdfDocument::loadPages()
     loadProvider();
     qDebug() << m_document->title() << m_document->numPages();
 
-    QVariantList pageLinks;
-
     for(int i = 0; i < pages; i++)
     {
+        QVariantList pageLinks;
         auto page =  m_document->page(i);
         auto links = page->links();
 
@@ -820,6 +824,63 @@ QVariantList PdfDocument::search(int page, const QString &text, Qt::CaseSensitiv
     return result;
 }
 
+void PdfDocument::cancelSearch()
+{
+    if (m_searchCancel)
+        m_searchCancel->store(true);
+    m_searchCancel.reset();
+}
+
+void PdfDocument::searchAsync(int startPage, const QString &text, Qt::CaseSensitivity caseSensitivity)
+{
+    cancelSearch();
+    if (!m_document || text.isEmpty() || startPage < 0 || startPage >= pages)
+        return;
+
+    const auto cancelled = std::make_shared<std::atomic_bool>(false);
+    m_searchCancel = cancelled;
+    const auto state = m_providerState;
+    const int pageCount = pages;
+    using SearchResult = QPair<int, QVariantList>;
+    auto *watcher = new QFutureWatcher<SearchResult>(this);
+    connect(watcher, &QFutureWatcher<SearchResult>::finished, this, [this, watcher, cancelled, startPage]() {
+        watcher->deleteLater();
+        if (cancelled->load() || m_searchCancel != cancelled)
+            return;
+        const auto result = watcher->result();
+        m_searchCancel.reset();
+        Q_EMIT searchFinished(result.first, result.second, result.first >= 0 && result.first < startPage);
+    });
+    watcher->setFuture(QtConcurrent::run([state, cancelled, startPage, pageCount, text, caseSensitivity]() -> SearchResult {
+        for (int offset = 0; offset < pageCount && !cancelled->load(); ++offset)
+        {
+            const int pageNumber = (startPage + offset) % pageCount;
+            // Acquire both without holding either while waiting for the other:
+            // rendering and document edits also use these locks. Release them
+            // between pages so other document work can proceed.
+            std::scoped_lock locks(state->mutex, popplerRenderMutex());
+            if (cancelled->load() || !state->document)
+                return {-1, {}};
+            auto page = state->document->page(pageNumber);
+            if (!page)
+                continue;
+            const auto matches = page->search(text, caseSensitivity == Qt::CaseInsensitive
+                                                       ? Poppler::Page::IgnoreCase : Poppler::Page::NoSearchFlags);
+            if (cancelled->load())
+                return {-1, {}};
+            if (matches.empty())
+                continue;
+            const auto size = page->pageSizeF();
+            QVariantList rectangles;
+            for (const auto &rect : matches)
+                rectangles.append(QRectF(rect.left() / size.width(), rect.top() / size.height(),
+                                        rect.width() / size.width(), rect.height() / size.height()));
+            return {pageNumber, rectangles};
+        }
+        return {-1, {}};
+    }));
+}
+
 QString PdfDocument::getText(const QRectF &rect, const QSize &pageSize, int page)
 {
     QMutexLocker popplerLocker(&popplerRenderMutex());
@@ -892,6 +953,7 @@ void PdfDocument::loadProvider()
 
 PdfDocument::~PdfDocument()
 {
+    cancelSearch();
     if (m_providerState)
     {
         QMutexLocker locker(&m_providerState->mutex);

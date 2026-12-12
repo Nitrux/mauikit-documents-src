@@ -280,6 +280,23 @@ Maui.Page
                 isLoading = false
             }
 
+            onSearchFinished: (page, results, wrapped) =>
+            {
+                if (page < 0)
+                {
+                    control.searchNotFound()
+                    return
+                }
+                if (wrapped)
+                    control.searchRestartedFromTheBeginning()
+                const searchResults = []
+                for (let i = 0; i < results.length; ++i)
+                    searchResults.push({ page: page, rect: results[i] })
+                control.__currentSearchResults = searchResults
+                control.__currentSearchResultIndex = 0
+                control.__scrollTo(control.__currentSearchResult)
+            }
+
             onDocumentLocked: _passwordDialog.open()
         }
 
@@ -1293,6 +1310,7 @@ Maui.Page
 
     function search(text)
     {
+        poppler.cancelSearch()
         if (!poppler.isValid)
             return
 
@@ -1332,45 +1350,7 @@ Maui.Page
         if (startPage >= _listView.count)
             throw new Error('Start page index is larger than number of pages in document')
 
-        function resultFound(page, result)
-        {
-            var searchResults = []
-            for (var i = 0; i < result.length; ++i)
-                searchResults.push({ page: page, rect: result[i] })
-            __currentSearchResults = searchResults
-            __currentSearchResultIndex = 0
-            __scrollTo(__currentSearchResult)
-        }
-
-        var found = false
-        for (var page = startPage; page < _listView.count; ++page)
-        {
-            var result = poppler.search(page, text, searchSensitivity)
-            if (result.length > 0)
-            {
-                found = true
-                resultFound(page, result)
-                break
-            }
-        }
-
-        if (!found)
-        {
-            for (page = 0; page < startPage; ++page)
-            {
-                result = poppler.search(page, text, searchSensitivity)
-                if (result.length > 0)
-                {
-                    found = true
-                    control.searchRestartedFromTheBeginning()
-                    resultFound(page, result)
-                    break
-                }
-            }
-        }
-
-        if (!found)
-            control.searchNotFound()
+        poppler.searchAsync(startPage, text, searchSensitivity)
     }
 
     function __scrollTo(destination)
